@@ -1,0 +1,10 @@
+{
+  "description": "Explore an AI-powered personal safety platform that detects emergencies, verifies threats, and sends instant alerts with GPS location to help users get assistance faster.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
